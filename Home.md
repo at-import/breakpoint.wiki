@@ -4,3 +4,4 @@ Breakpoint makes writing media queries in Sass super simple. Create a variable u
   * [Requirements](https://github.com/Team-Sass/breakpoint/wiki/Installation#requirements)
   * [Installation](https://github.com/Team-Sass/breakpoint/wiki/Installation#installation)
   * [Using Breakpoint](https://github.com/Team-Sass/breakpoint/wiki/Installation#using-breakpoint)
+  * [Upgrading to Breakpoint 1.0](https://github.com/Team-Sass/breakpoint/wiki/Installation#upgrading-from-breakpoint-10)
