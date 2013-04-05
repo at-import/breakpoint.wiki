@@ -25,3 +25,7 @@ If you already have a project made and you'd like to use Breakpoint with it, add
 Then, add the following to your Sass file towards the top:
 
 `@import "breakpoint";`
+
+## Upgrading from Breakpoint 1.0
+
+If you are currently using Breakpoint 1.x, upgrading to Breakpoint 2.x is easy. Simply update your gem, and then before you start using Breakpoint, set `$breakpoint-legacy-syntax: true;`. In addition to this, we have removed the `$media` and `$no-query` options from the `breakpoint` mixin in favor of including them in the variables with the mixin instead. See the section on it to be awesome.
