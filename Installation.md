@@ -16,7 +16,7 @@ Once you have Sass and Compass installed, installing Breakpoint is easy. Simply 
 
 If you are on an Mac or Unix computer, you may need to append that command with `sudo `, and then type in your password to continue. The following installation instructions must be done from the command line.
 
-### Using with an Existing Project
+## Using Breakpoint
 
 If you already have a project made and you'd like to use Breakpoint with it, add the following to your `config.rb` file:
 
