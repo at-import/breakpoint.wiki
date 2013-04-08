@@ -26,6 +26,16 @@ Then, add the following to your Sass file towards the top:
 
 `@import "breakpoint";`
 
-## Upgrading from Breakpoint 1.0
+## Upgrading from Breakpoint 1.x
 
 If you are currently using Breakpoint 1.x, upgrading to Breakpoint 2.x is easy. Simply update your gem, and then before you start using Breakpoint, set `$breakpoint-legacy-syntax: true;`. In addition to this, we have removed the `$media` and `$no-query` options from the `breakpoint` mixin in favor of including them in the variables with the mixin instead. See the section on it to be awesome.
+
+## Staying on 1.x
+
+If, for some reason, you'd like to stay on Breakpoint 1.x, you are going to need to install and configure [Bundler](http://gembundler.com/). If you are going to be using Bundler, be sure to include _all_ Compass Extensions and the versions you'd like to stay at in order to have them all available. Your Gemfile including Breakpoint could look something like the following:
+
+```ruby
+gem 'breakpoint', '~>1.3'
+```
+
+Once you've set up your Gemfile, run `bundle install` to install the Gem versions and lock in the dependencies. Then, to compile your Sass, instead of running `compass watch`, you'd run `bundle exec compass watch`, which will run Compass Watch using only the gems that are locked in.
