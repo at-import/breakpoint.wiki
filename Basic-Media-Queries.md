@@ -21,7 +21,7 @@ $pair: 456px 794px;
 }
 ```
 
-```css
+```scss
  /* Nested Breakpoint calls become separate media queries */
 #foo {
   content: 'No Media Queries';
