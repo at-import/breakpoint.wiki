@@ -40,7 +40,7 @@ $pair: 456px 794px;
 }
 ```
 
-## Accessible Media Queries
+## EM Based Media Queries
 
 Breakpoint is also smart enough to be able to rewrite your no-em based media queries into em based media queries, which are much more accessible. To do so, simple set `$breakpoint-to-ems: true;` and all of your relevant media queries will be turned into ems!
 
