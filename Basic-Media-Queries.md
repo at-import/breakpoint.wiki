@@ -39,3 +39,22 @@ $pair: 456px 794px;
   }
 }
 ```
+
+## Accessible Media Queries
+
+Breakpoint is also smart enough to be able to rewrite your no-em based media queries into em based media queries, which are much more accessible. To do so, simple set `$breakpoint-to-ems: true;` and all of your relevant media queries will be turned into ems!
+
+```css
+/* Setting $breakpoint-to-ems: true will write Media Queries in Ems! */
+@media (min-width: 33.9375em) {
+  #foo {
+    content: 'Small Media Query';
+  }
+}
+
+@media (min-width: 33.9375em) and (max-width: 49.625em) {
+  #foo {
+    content: 'Fenced Media Query';
+  }
+}
+```
