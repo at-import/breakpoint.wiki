@@ -36,7 +36,7 @@ $custom-pair: (height 421px 876px);
 }
 ```
 
-``css
+```css
 @media (min-height: 421px) and (max-height: 876px) {
   #foo {
     content: 'Custom Pair';
@@ -108,7 +108,7 @@ $cross-reso: max-resolution 143dpi;
 }
 ```
 
-``css
+```css
 /* Breakpoint will transform the DPPX unit into cross-browser compatible resolution queries and DPI units into cross-browser DPR queries! */
 @media (min-resolution: 1.5dppx), (-webkit-min-device-pixel-ratio: 1.5), (min--moz-device-pixel-ratio: 1.5), (min-resolution: 144dpi) {
   #foo {
