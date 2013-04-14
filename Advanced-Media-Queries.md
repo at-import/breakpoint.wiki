@@ -58,7 +58,7 @@ $print-land: print monochrome (orientation landscape);
 }
 ```
 
-``css
+```css
 @media print and (monochrome) and (orientation: landscape) {
   #foo {
     content: 'Monochrome Print in Landscape';
