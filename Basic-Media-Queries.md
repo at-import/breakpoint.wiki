@@ -21,7 +21,7 @@ $pair: 456px 794px;
 }
 ```
 
-```scss
+```css
  /* Nested Breakpoint calls become separate media queries */
 #foo {
   content: 'No Media Queries';
@@ -38,4 +38,4 @@ $pair: 456px 794px;
     content: 'Fenced Media Query';
   }
 }
-```css
+```
