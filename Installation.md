@@ -10,7 +10,7 @@ If you are using [CodeKit](http://incident57.com/codekit/), you are going to nee
 
 ## Installation
 
-Once you have Sass and Compass installed, installing Breakpoint is easy, however it has to be done from the command line. If you're new to the terminal, [here's a nice introduction](http://thesassway.com/beginner/getting-started-with-sass-and-compass). Simply open up your Terminal if you're on a Mac or Unix computer, or Command Prompt with Ruby if you're on a Windows computer, and type in the following:
+Once you have Sass and Compass installed, installing Breakpoint is easy, however it has to be done from the command line. If you're new to the terminal, [here's a nice introduction](http://hellointerweb.com/a-non-nerds-guide-to-the-command-line). Simply open up your Terminal if you're on a Mac or Unix computer, or Command Prompt with Ruby if you're on a Windows computer, and type in the following:
 
 `gem install breakpoint`
 
