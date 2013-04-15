@@ -29,32 +29,32 @@ $pair: 456px 794px;
 
 @media (min-width: 543px) {
   #foo {
-    content: 'Small Media Query';
+    content: 'Basic Media Query';
   }
 }
 
 @media (min-width: 456px) and (max-width: 794px) {
   #foo {
-    content: 'Fenced Media Query';
+    content: 'Paired Media Query';
   }
 }
 ```
 
 ## EM Based Media Queries
 
-Breakpoint is also smart enough to be able to rewrite your no-em based media queries into em based media queries, which are much more accessible. To do so, simple set `$breakpoint-to-ems: true;` and all of your relevant media queries will be turned into ems!
+Breakpoint is also smart enough to be able to rewrite your non-em based media queries into em based media queries, which are much more accessible. To do so, simple set `$breakpoint-to-ems: true;` and all of your relevant media queries will be turned into ems!
 
 ```css
 /* Setting $breakpoint-to-ems: true will write Media Queries in Ems! */
 @media (min-width: 33.9375em) {
   #foo {
-    content: 'Small Media Query';
+    content: 'Basic Media Query';
   }
 }
 
 @media (min-width: 33.9375em) and (max-width: 49.625em) {
   #foo {
-    content: 'Fenced Media Query';
+    content: 'Paired Media Query';
   }
 }
 ```
