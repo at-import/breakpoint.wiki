@@ -10,11 +10,11 @@ If you are using [CodeKit](http://incident57.com/codekit/), you are going to nee
 
 ## Installation
 
-Once you have Sass and Compass installed, installing Breakpoint is easy. Simply open up your Terminal if you're on a Mac or Unix computer, or Command Prompt with Ruby if you're on a Windows computer, and type in the following:
+Once you have Sass and Compass installed, installing Breakpoint is easy, however it has to be done from the command line. If you're new to the terminal, [here's a nice introduction](http://thesassway.com/beginner/getting-started-with-sass-and-compass). Simply open up your Terminal if you're on a Mac or Unix computer, or Command Prompt with Ruby if you're on a Windows computer, and type in the following:
 
 `gem install breakpoint`
 
-If you are on an Mac or Unix computer, you may need to append that command with `sudo `, and then type in your password to continue. The following installation instructions must be done from the command line.
+If you are on an Mac or Unix computer, you may need to append that command with `sudo `, and then type in your password to continue. 
 
 ## Using Breakpoint
 
@@ -28,7 +28,7 @@ Then, add the following to your Sass file towards the top:
 
 ## Upgrading from Breakpoint 1.x
 
-If you are currently using Breakpoint 1.x, upgrading to Breakpoint 2.x is easy. Simply update your gem, and then before you start using Breakpoint, set `$breakpoint-legacy-syntax: true;`. In addition to this, we have removed the `$media` and `$no-query` options from the `breakpoint` mixin in favor of including them in the variables with the mixin instead. See the section on it to be awesome.
+If you are currently using Breakpoint 1.x, upgrading to Breakpoint 2.x is easy. Simply update your gem, and then before you start using Breakpoint, set `$breakpoint-legacy-syntax: true;`. In addition to this, we have removed the `$media` and `$no-query` options from the `breakpoint` mixin in favor of including them in the variables with the mixin instead. See the [No Query](No-Query-Fallbacks) section for more details.
 
 ## Staying on 1.x
 
