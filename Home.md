@@ -19,3 +19,5 @@ Breakpoint makes writing media queries in Sass super simple. Create a variable u
   * [Separate Fallback File](https://github.com/Team-Sass/breakpoint/wiki/No-Query-Fallbacks#separate-fallback-file)
   * [Separate Fallback File, Specific Fallbacks](https://github.com/Team-Sass/breakpoint/wiki/No-Query-Fallbacks#separate-fallback-file-specific-fallbacks)
 5. [Breakpoint Context](https://github.com/Team-Sass/breakpoint/wiki/Breakpoint-Context)
+  * [Single Context Query](https://github.com/Team-Sass/breakpoint/wiki/Breakpoint-Context#single-context-query)
+  * [Multiple Contexts Query](https://github.com/Team-Sass/breakpoint/wiki/Breakpoint-Context#multiple-contexts-query)
