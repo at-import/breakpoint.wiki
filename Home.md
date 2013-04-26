@@ -21,3 +21,4 @@ Breakpoint makes writing media queries in Sass super simple. Create a variable u
 5. [Breakpoint Context](https://github.com/Team-Sass/breakpoint/wiki/Breakpoint-Context)
   * [Single Context Query](https://github.com/Team-Sass/breakpoint/wiki/Breakpoint-Context#single-context-query)
   * [Multiple Contexts Query](https://github.com/Team-Sass/breakpoint/wiki/Breakpoint-Context#multiple-contexts-query)
+6. [Respond-to](https://github.com/Team-Sass/breakpoint/wiki/Respond-To)
