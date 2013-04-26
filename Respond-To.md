@@ -1,7 +1,9 @@
 Breakpoint now includes the alternative Respond-to syntax which provides for slightly more semantic reading of your media queries when used. There's nothing additional you need to import, and it supports all of the features of standard Breakpoint. Usage is simple; using the `$breakpoints` variable, set a string name and associated breakpoint query, and then call `respond-to` instead of `breakpoint`.
 
 ```scss
+// We can use all of the Breakpoint control variables with respond-to as well!
 $breakpoint-no-query-fallbacks: true;
+$breakpoint-to-ems: true;
 
 // These numbers were chosen at random. Don't look too far into them.
 $breakpoints: 'one column to two columns' 456px,
@@ -26,12 +28,12 @@ $breakpoints: 'one column to two columns' 456px,
 ```
 
 ```css
-@media (min-width: 456px) {
+@media (min-width: 28.5em) {
   #foo {
     content: "Now it's two columns!";
   }
 }
-@media (min-width: 876px) and (max-width: 1324px) {
+@media (min-width: 54.75em) and (max-width: 82.75em) {
   #foo {
     content: 'This is between a medium and large size';
   }
