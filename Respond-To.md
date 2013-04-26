@@ -13,7 +13,8 @@ $breakpoints: 'one column to two columns' 456px,
 
 #foo {
   @include respond-to('one column to two columns') {
-    content: "Now it's two columns!";
+    // We can, of course, use breakpoint-get-context as well with respond-to
+    content: "min-width:" breakpoint-get-context('min-width');
   }
   @include respond-to('between medium and large') {
     content: 'This is between a medium and large size';
@@ -30,7 +31,7 @@ $breakpoints: 'one column to two columns' 456px,
 ```css
 @media (min-width: 28.5em) {
   #foo {
-    content: "Now it's two columns!";
+    content: "min-width:" 456px;
   }
 }
 @media (min-width: 54.75em) and (max-width: 82.75em) {
