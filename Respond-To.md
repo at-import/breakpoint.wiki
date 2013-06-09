@@ -9,7 +9,8 @@ $breakpoint-to-ems: true;
 $breakpoints: 'one column to two columns' 456px,
               'between medium and large' (876px 1324px, 'no-query' '.no-mq'),
               'high resolution' (min-resolution 1.5dppx),
-              'handheld device or landscape' (handheld, orientation landscape);
+              'handheld device or landscape' (handheld, orientation landscape),
+              'coarse input' (pointer coarse);
 
 #foo {
   @include respond-to('one column to two columns') {
@@ -24,6 +25,9 @@ $breakpoints: 'one column to two columns' 456px,
   }
   @include respond-to('handheld device or landscape') {
     content: "Handheld device, or maybe it's in landscape";
+  }
+  @include respond-to('coarse input', $no-query: '.touch') {
+    content: 'Coarse input method';
   }
 }
 ```
@@ -51,5 +55,13 @@ $breakpoints: 'one column to two columns' 456px,
   #foo {
     content: "Handheld device, or maybe it's in landscape";
   }
+}
+@media (pointer: coarse) {
+  #foo {
+    content: 'Coarse input method';
+  }
+}
+.touch #foo {
+  content: 'Coarse input method';
 }
 ```
