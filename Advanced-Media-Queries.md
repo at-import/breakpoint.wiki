@@ -49,7 +49,7 @@ $custom-pair: (height 421px 876px);
 You can combine multiple feature queries into a compound media query, allowing for many features to be true in order for the query to pass.
 
 ```scss
-$print-land: print monochrome (orientation landscape);
+$print-land: print monochrome (orientation landscape) (min-height 8.5in);
 
 #foo {
   @include breakpoint($print-land) {
@@ -59,7 +59,7 @@ $print-land: print monochrome (orientation landscape);
 ```
 
 ```css
-@media print and (monochrome) and (orientation: landscape) {
+@media print and (monochrome) and (orientation: landscape) and (min-height: 8.5in) {
   #foo {
     content: 'Monochrome Print in Landscape';
   }
