@@ -1,5 +1,9 @@
 Ever wanted to get the context of a media query from within a mixin or function? Well we have, so we’ve made that possible! Simply call the `breakpoint-get-context($feature)` function which will either return the contextual value for that feature (`'min-width'`, `'max-width'`, etc…) or `false`. You can then do all the awesomeness that you’ve ever wanted to do with that information.
 
+## Available Context
+
+The most basic way to query your context is to see if you are inside a media query at all. Simply call the function `breakpoint-has-context()` and it will return `true` if you are inside of a context and `false` if you are now.
+
 ## Single Context Query
 
 Querying when you've got a single context is easy. It simply returns the value if you're in a context, or `false` if you're not.
