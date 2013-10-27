@@ -4,6 +4,8 @@ Breakpoint also allows you to write advanced media queries to query for anything
 
 You can include a media type in your media query definition. Media types must be the first item in your media query, and can include `only` and `not` queries. According to the standard, you may omit the `all` media type if using it, so to make for more concise media queries we do so. If you would like the `all` media type to print out, set `$breakpoint-force-media-all: true;`
 
+Note: You need to wrap keywords with media types in quotes, like so: `$media-not: 'not print'` and `$media-not-plus-fenced: 'not print' 500px 700px;` 
+
 ```scss
 $media: 'not screen' 700px;
 
