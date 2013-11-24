@@ -6,11 +6,19 @@ $breakpoint-no-query-fallbacks: true;
 $breakpoint-to-ems: true;
 
 // These numbers were chosen at random. Don't look too far into them.
-$breakpoints: 'one column to two columns' 456px,
-              'between medium and large' (876px 1324px, 'no-query' '.no-mq'),
-              'high resolution' (min-resolution 1.5dppx),
-              'handheld device or landscape' (handheld, orientation landscape),
-              'coarse input' (pointer coarse);
+$breakpoints: add-breakpoint('one column to two columns', 456px);
+$breakpoints: add-breakpoint('between medium and large', (876px 1324px, 'no-query' '.no-mq'));
+$breakpoints: add-breakpoint('high resolution', min-resolution 1.5dppx);
+$breakpoints: add-breakpoint('handheld device or landscape', (handheld, orientation landscape));
+$breakpoints: add-breakpoint('coarse input', pointer coarse);
+
+// What $breakpoints looks like under the hood, utilizing Sass 3.3 Maps
+// $breakpoints: ('one column to two columns': 456px,
+//              'between medium and large': (876px 1324px, 'no-query' '.no-mq'),
+//              'high resolution': (min-resolution 1.5dppx),
+//              'handheld device or landscape': (handheld, orientation landscape),
+//              'coarse input': (pointer coarse)
+// );
 
 #foo {
   @include respond-to('one column to two columns') {
