@@ -10,7 +10,7 @@ If you are using [CodeKit](http://incident57.com/codekit/), you are going to nee
 
 ![CodeKit Compass settings](http://f.cl.ly/items/320z0n1b1b2Q2Q0P351R/Screen%20Shot%202013-04-03%20at%202.14.30%20PM.png)
 
-**BE AWARE that CodeKit (and most other GUI compilers) does not support Bundler usage and are therefore NOT RECOMMENDED**
+**BE AWARE that CodeKit and most other GUI compilers *do not support Bundler* and are therefore *NOT RECOMMENDED***
 
 ## Installation
 
