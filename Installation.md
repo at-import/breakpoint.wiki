@@ -14,12 +14,12 @@ If you are using [CodeKit](http://incident57.com/codekit/), you are going to nee
 
 ## Installation
 
-The preferred way to install and use Breakpoint is through Bundler. To do so, add the following to your Gemfile:
+The preferred way to install and use Breakpoint is through Bundler. To do so, add the following to your Gemfile (Sass and Compass are provided to ensure the correct versions are used):
 
 ```ruby
 gem "sass", "~>3.3.0.rc.2"
 gem "compass", "~>0.13.alpha.12"
-gem "breakpoint", "~> 2.2.0"
+gem "breakpoint", "~>2.2.0"
 ```
 
 Once you have done so, run `bundle install` to install your dependencies, and remember to run all of your compilation through `bundle exec`.
