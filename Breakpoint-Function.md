@@ -70,3 +70,5 @@ $no-query: 700px, 'no-query' '.no-mq';
   _no-query: ".no-mq";
 }
 ```
+
+##### [Test](https://github.com/Team-Sass/breakpoint/blob/2.x.x/tests/tests/17_breakpoint-function.scss) -> [Control](https://github.com/Team-Sass/breakpoint/blob/2.x.x/tests/controls/17_breakpoint-function.css)
