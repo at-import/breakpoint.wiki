@@ -36,7 +36,7 @@ $no-query: 700px, 'no-query' '.no-mq';
 }
 ```
 
-When passing in `$contexts...` as well, each context passed in will query the Breakpoint context for that feature and create a map key for that feature. Media and no-query can also be queried through this. Each value will be identical to what would be returned from [`breakpoint-get-context`](https://github.com/Team-Sass/breakpoint/wiki/Breakpoint-Context).
+When passing in `$contexts...` as well, a new key will be added in the return map called `context` with each context passed in will querying the Breakpoint context for that feature and creating a map key under `context` for that feature. Media and no-query can also be queried this way. Each value will be identical to what would be returned from [`breakpoint-get-context`](https://github.com/Team-Sass/breakpoint/wiki/Breakpoint-Context).
 
 ```scss
 /* Sass */
@@ -45,12 +45,14 @@ $no-query: 700px, 'no-query' '.no-mq';
 .context {
   /* Or Query */
   $bkpt: breakpoint($dynamic-context, 'min-width', 'min-height', 'orientation', 'no-query');
-  @each $k, $v in $bkpt {
+  $contexts: map-get($bkpt, 'context');
+  @each $k, $v in $contexts {
     _#{$k}: inspect($v);
   }
   /* No Query */
   $bkpt: breakpoint($no-query, 'min-width', 'max-width', 'media');
-  @each $k, $v in $bkpt {
+  $contexts: map-get($bkpt, 'context');
+  @each $k, $v in $contexts {
     _#{$k}: inspect($v);
   }
 }
