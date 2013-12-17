@@ -2,7 +2,7 @@ Breakpoint is a first-of-its-kind media query engine built to harness the power 
 
 ## Requirements
 
-Breakpoint is a Compass extension, so you're going to need both Sass and Compass installed. If you do not already have them installed, please read [Installing Sass and Compass Across All Platforms](http://snugug.com/musings/installing-sass-and-compass-across-all-platform). Breakpoint 2.2.x requires *Sass 3.3.0.rc.1* and *Compass 0.13.alpha.10* or higher.
+Breakpoint is a Compass extension, so you're going to need both Sass and Compass installed. If you do not already have them installed, please read [Installing Sass and Compass Across All Platforms](http://snugug.com/musings/installing-sass-and-compass-across-all-platform). Breakpoint 2.2.x requires *Sass 3.3.0.rc.2* and *Compass 1.0.0.alpha.13* or higher.
 
 **It is HIGHLY RECOMMENDED that you run all Sass and Compass commands through [Bundler](http://bundler.io/)**
 
@@ -19,12 +19,12 @@ The preferred way to install and use Breakpoint is through Bundler. To do so, ad
 ```ruby
 gem "sass", "~>3.3.0.rc.2"
 gem "compass", "~>1.0.0.alpha.13"
-gem "breakpoint", "~>2.3.1"
+gem "breakpoint", "~>2.4.0"
 ```
 
 Once you have done so, run `bundle install` to install your dependencies, and remember to run all of your compilation through `bundle exec`.
 
-As of Breakpoint 2.2.0, you can also install Breakpoint through [Bower](http://bower.io/) as it no longer has any Ruby requirements. To do so, run the following command:
+As of Breakpoint 2.2.0, you can also install Breakpoint through [Bower](http://bower.io/) as it no longer has any Ruby requirements and can be run as a Sass package as opposed to a Compass extension. To do so, run the following command:
 
 ```bash
 bower install compass-breakpoint --save-dev
@@ -41,6 +41,8 @@ If you already have a project made and you'd like to use Breakpoint with it, add
 Then, add the following to your Sass file towards the top:
 
 `@import "breakpoint";`
+
+If you would like to take advantage of performance gains introduced in Breakpoint 2.4.0 through the use of [Memoization](http://en.wikipedia.org/wiki/Memoization), simply import [Sassy Maps's Memo Module](https://github.com/team-sass/sassy-maps#memo) before you import Breakpoint `@import "memo"`. Sassy Maps will be downloaded as a dependency for both the Compass extension and the Bower package and are available for immediate import with both.
 
 ## Upgrading from Breakpoint 1.x
 
