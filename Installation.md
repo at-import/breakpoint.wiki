@@ -42,7 +42,7 @@ Then, add the following to your Sass file towards the top:
 
 `@import "breakpoint";`
 
-If you would like to take advantage of performance gains introduced in Breakpoint 2.4.0 through the use of [Memoization](http://en.wikipedia.org/wiki/Memoization), simply import [Sassy Maps's Memo Module](https://github.com/team-sass/sassy-maps#memo) before you import Breakpoint `@import "memo"`. Sassy Maps will be downloaded as a dependency for both the Compass extension and the Bower package and are available for immediate import with both.
+If you would like to take advantage of performance gains introduced in Breakpoint 2.4.0 through the use of [Memoization](http://en.wikipedia.org/wiki/Memoization), simply import [Sassy Maps' Memo Module](https://github.com/team-sass/sassy-maps#memo) before you import Breakpoint `@import "memo"`. Sassy Maps will be downloaded as a dependency for both the Compass extension and the Bower package and are available for immediate import with both.
 
 ## Upgrading from Breakpoint 1.x
 
