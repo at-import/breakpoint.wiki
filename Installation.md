@@ -27,7 +27,7 @@ Once you have done so, run `bundle install` to install your dependencies, and re
 As of Breakpoint 2.2.0, you can also install Breakpoint through [Bower](http://bower.io/) as it no longer has any Ruby requirements and can be run as a Sass package as opposed to a Compass extension. To do so, run the following command:
 
 ```bash
-bower install compass-breakpoint --save-dev
+bower install breakpoint-sass --save-dev
 ```
 
 *BE AWARE* that while you can install Breakpoint through Bower, Breakpoint still only works with Sass compilers that have full compatibility with Sass 3.3.x and greater. You are also going to need to add the folder using Compass's [`add_import_path`](http://compass-style.org/help/tutorials/configuration-reference/) config option instead of the standard `require`.
