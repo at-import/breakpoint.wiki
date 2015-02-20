@@ -2,7 +2,7 @@ Breakpoint is a first-of-its-kind media query engine built to harness the power 
 
 ## Requirements
 
-Breakpoint is a Compass extension, so you're going to need both Sass and Compass installed. If you do not already have them installed, please read [Installing Sass and Compass Across All Platforms](http://snugug.com/musings/installing-sass-and-compass-across-all-platform). Breakpoint 2.2.x requires *Sass 3.3.0* and *Compass 1.0.0.alpha.13* or higher.
+Breakpoint is a Sass plugin, so you're going to need both Sass. If you do not already it installed, please read [Installing Sass and Compass Across All Platforms](http://snugug.com/musings/installing-sass-and-compass-across-all-platform). Breakpoint 2.2.x requires *Sass 3.3.0* or greater.
 
 **It is HIGHLY RECOMMENDED that you run all Sass and Compass commands through [Bundler](http://bundler.io/)**
 
